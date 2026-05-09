@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.jbeval/
+
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+build/
+dist/
+
+# The ONNX model is too large for normal GitHub pushes.
+# Put it in GitHub Releases, object storage, or track it with Git LFS.
+model/*.onnx
+
